@@ -91,3 +91,21 @@ class MultiHeadAttention(nn.Module):
 
         out, weights = scaled_dot_product_attention(q, k, v, mask=mask)
         return self.out_proj(self._merge_heads(out)), weights
+
+    def forward_step(self, x_t, cache):
+        """Process one new token during generation, reusing past keys/values.
+
+        x_t:   (batch, 1, d_model), the newest token only
+        cache: a KVCache (src/kv_cache.py) holding the keys and values of
+               all earlier tokens; the new token's key and value are added.
+
+        No causal mask is needed: the single query is the newest token,
+        and every token in the cache is in its past.
+        """
+        q = self._split_heads(self.q_proj(x_t))
+        k_new = self._split_heads(self.k_proj(x_t))
+        v_new = self._split_heads(self.v_proj(x_t))
+
+        k, v = cache.append(k_new, v_new)
+        out, weights = scaled_dot_product_attention(q, k, v)
+        return self.out_proj(self._merge_heads(out)), weights

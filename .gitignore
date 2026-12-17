@@ -15,3 +15,6 @@ desktop.ini
 # Editors
 .vscode/
 .idea/
+
+# Generated
+figures/
