@@ -9,7 +9,7 @@ Hands-on notebooks for **From Scratch to Scale**, my Medium series on how large 
 | Part | Post | Notebook |
 | --- | --- | --- |
 | 1 | [Attention, and Why Transformers Are Expensive](https://medium.com/@zelihaguven/attention-and-why-transformers-are-expensive-c19edf1155dc) | [`01_transformer_attention.ipynb`](notebooks/architecture/01_transformer_attention.ipynb) [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/zelihaguven/llm-concepts/blob/main/notebooks/architecture/01_transformer_attention.ipynb) |
-| 2 | The KV-Cache and Latent Attention *(post coming soon)* | [`02_kv_cache.ipynb`](notebooks/architecture/02_kv_cache.ipynb) [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/zelihaguven/llm-concepts/blob/main/notebooks/architecture/02_kv_cache.ipynb) |
+| 2 | [The KV-Cache and Latent Attention](https://medium.com/@zelihaguven/the-kv-cache-and-latent-attention-a13b3c209698) | [`02_kv_cache.ipynb`](notebooks/architecture/02_kv_cache.ipynb) [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/zelihaguven/llm-concepts/blob/main/notebooks/architecture/02_kv_cache.ipynb) |
 | 3 | Mixture of Experts *(planned)* | |
 
 Later parts will move from model architecture to embeddings (GTEs, Matryoshka Representation Learning) and retrieval (query expansion, RAG Fusion).
