@@ -14,6 +14,10 @@ Hands-on notebooks for **From Scratch to Scale**, my Medium series on how large 
 
 Later parts will move from model architecture to embeddings (GTEs, Matryoshka Representation Learning) and retrieval (query expansion, RAG Fusion).
 
+### Further reading
+
+- [Seeing Through Someone Else's Eyes: Multi-Agent Deformable Attention](https://medium.com/@zelihaguven/seeing-through-someone-elses-eyes-multi-agent-deformable-attention-dde421d29310): a From Scratch to Scale post on cooperative perception, based on the CoST paper (ICCV 2025). It explains the method from the paper and has no notebook.
+
 ## What Part 1 covers
 
 - Scaled dot-product attention in about 20 lines, verified against `torch.nn.functional.scaled_dot_product_attention`
